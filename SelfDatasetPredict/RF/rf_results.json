@@ -1,0 +1,27 @@
+{
+  "rf": {
+    "model_type": "RandomForestRegressor",
+    "configuration": "RF-Large",
+    "n_estimators": 200,
+    "max_depth": 50,
+    "n_features": 39,
+    "metrics": {
+      "Train_RMSE": 0.37665878551470894,
+      "Val_RMSE": 1.4355314517833855,
+      "RMSE": 0.7188357062201309,
+      "MAE": 0.372427196367359
+    },
+    "flops": {
+      "flops_per_sample": 5231,
+      "total_params": 3390388,
+      "n_estimators": 200,
+      "max_depth": 50
+    },
+    "size": {
+      "disk_size_bytes": 244160595,
+      "disk_size_kb": 238438.0810546875,
+      "memory_size_bytes": 244160595,
+      "memory_size_kb": 238438.0810546875
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "lstm": {
+    "model_type": "LSTM",
+    "architecture": "LSTM-H64-L2-sliding",
+    "n_features": 28,
+    "seq_len": 30,
+    "metrics": {
+      "Train_RMSE": 2.3588455313464625,
+      "Val_RMSE": 4.3122664678616225,
+      "RMSE": 3.70152177188442,
+      "MAE": 2.2151260375976562
+    },
+    "flops": {
+      "flops_per_sample": 3394688,
+      "total_params": 57409,
+      "hidden_size": 64,
+      "num_layers": 2,
+      "seq_len": 30
+    },
+    "size": {
+      "disk_size_bytes": 236149,
+      "disk_size_kb": 230.6142578125,
+      "memory_size_bytes": 229636,
+      "memory_size_kb": 224.25390625,
+      "num_parameters": 57409
+    }
+  }
+}

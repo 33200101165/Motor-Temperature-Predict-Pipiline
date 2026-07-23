@@ -1,0 +1,28 @@
+{
+  "lgbm": {
+    "model_type": "LGBMRegressor",
+    "configuration": "LGB-Small",
+    "n_estimators": 200,
+    "learning_rate": 0.1,
+    "max_depth": 7,
+    "n_features": 39,
+    "metrics": {
+      "Train_RMSE": 0.9449921802560692,
+      "Val_RMSE": 2.86474501375458,
+      "RMSE": 1.9065662063390443,
+      "MAE": 0.696005056707875
+    },
+    "flops": {
+      "flops_per_sample": 2000,
+      "total_params": 6200,
+      "n_estimators": 200,
+      "max_depth": 7
+    },
+    "size": {
+      "disk_size_bytes": 481806,
+      "disk_size_kb": 470.513671875,
+      "memory_size_bytes": 481806,
+      "memory_size_kb": 470.513671875
+    }
+  }
+}

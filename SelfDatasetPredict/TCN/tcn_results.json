@@ -1,0 +1,32 @@
+{
+  "tcn": {
+    "model_type": "TCN",
+    "architecture": "TCN-64-32-sliding",
+    "n_features": 8,
+    "seq_len": 30,
+    "feature_type": "physics_only (no manual time features)",
+    "metrics": {
+      "Train_RMSE": 4.633367855757578,
+      "Val_RMSE": 6.148593226863653,
+      "RMSE": 1.9750126126043572,
+      "MAE": 1.636910080909729
+    },
+    "flops": {
+      "flops_per_sample": 1544704,
+      "total_params": 25921,
+      "num_channels": [
+        64,
+        32
+      ],
+      "kernel_size": 3,
+      "seq_len": 30
+    },
+    "size": {
+      "disk_size_bytes": 112545,
+      "disk_size_kb": 109.9072265625,
+      "memory_size_bytes": 103684,
+      "memory_size_kb": 101.25390625,
+      "num_parameters": 25921
+    }
+  }
+}

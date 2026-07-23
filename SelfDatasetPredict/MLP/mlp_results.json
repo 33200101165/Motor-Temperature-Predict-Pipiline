@@ -1,0 +1,40 @@
+{
+  "mlp": {
+    "model_type": "MLPRegressor",
+    "architecture": "MLP-Medium",
+    "hidden_layers": [
+      256,
+      64
+    ],
+    "layer_sizes": [
+      39,
+      256,
+      64,
+      1
+    ],
+    "n_features": 39,
+    "metrics": {
+      "Train_RMSE": 1.0680639775647847,
+      "Val_RMSE": 1.8605615372193167,
+      "RMSE": 1.4987241564281124,
+      "MAE": 0.852846086025238
+    },
+    "flops": {
+      "flops_per_sample": 53185,
+      "total_params": 26753,
+      "layer_sizes": [
+        39,
+        256,
+        64,
+        1
+      ],
+      "architecture": "MLP-Medium"
+    },
+    "size": {
+      "disk_size_bytes": 330658,
+      "disk_size_kb": 322.908203125,
+      "memory_size_bytes": 330658,
+      "memory_size_kb": 322.908203125
+    }
+  }
+}
